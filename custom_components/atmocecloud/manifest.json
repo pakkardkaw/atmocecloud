@@ -1,0 +1,11 @@
+{
+  "domain": "atmocecloud",
+  "name": "Atmoce Cloud",
+  "codeowners": ["@pakkardkaw"],
+  "config_flow": true,
+  "documentation": "https://github.com/pakkardkaw/atmocecloud",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/pakkardkaw/atmocecloud/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

@@ -1,0 +1,30 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Atmoce Cloud",
+        "description": "Enter the API key and secret issued by Atmoce-Cloud for your caller system.",
+        "data": {
+          "app_key": "API Key (app_key)",
+          "app_secret": "API Secret (app_secret)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Unable to authenticate with Atmoce Cloud. Check the API key and secret."
+    },
+    "abort": {
+      "already_configured": "This Atmoce Cloud account is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Atmoce Cloud options",
+        "data": {
+          "scan_interval": "Poll rate (seconds)"
+        }
+      }
+    }
+  }
+}
